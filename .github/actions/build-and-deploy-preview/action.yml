@@ -35,7 +35,7 @@ runs:
         pulumi-access-token: ${{ steps.pulumi-auth.outputs.pulumi-access-token }}
 
     - name: Install Node
-      uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+      uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
       with:
         node-version: "24.22.1"
         cache: 'yarn'
@@ -47,7 +47,7 @@ runs:
           themes/default/theme/stencil/yarn.lock
 
     - name: Install Go
-      uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6.5.0
+      uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
       id: setup-go
       with:
         go-version-file: tools/resourcedocsgen/go.mod
