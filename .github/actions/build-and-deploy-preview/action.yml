@@ -74,7 +74,7 @@ runs:
         python3 scripts/ci/community-package/cli.py preview --pr "$PR"
 
     - name: Validate JSON file syntax
-      uses: limitusus/json-syntax-check@77d5756026b93886eaa3dc6ca1c4b17dd19dc703 # v2.0.2
+      uses: limitusus/json-syntax-check@6e25e4304c75d72195ad8c6fca739cb2e99c3fb1 # v2.0.3
       with:
         pattern: "community-packages/package-list.json"
 
